@@ -1,0 +1,15 @@
+LICENSE
+README.md
+setup.py
+kindle_clippings/__init__.py
+kindle_clippings/cli.py
+kindle_clippings/exporter.py
+kindle_clippings/parser.py
+kindle_clippings.egg-info/PKG-INFO
+kindle_clippings.egg-info/SOURCES.txt
+kindle_clippings.egg-info/dependency_links.txt
+kindle_clippings.egg-info/entry_points.txt
+kindle_clippings.egg-info/requires.txt
+kindle_clippings.egg-info/top_level.txt
+tests/test_exporter.py
+tests/test_parser.py
